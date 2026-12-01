@@ -3827,6 +3827,36 @@ Who's doing the roll out of save payees tonight?
 
 آج رات Save Payees فیچر کو کون ڈیپلائے کر رہا ہے؟
 
+14 people just ignored my meetings. That shows that my influence is not very good.
+
+14 لوگوں نے میری میٹنگز کو نظر انداز کر دیا۔ اس سے ظاہر ہوتا ہے کہ میرا اثر و رسوخ زیادہ نہیں ہے
+
+<img width="717" height="408" alt="image" src="https://github.com/user-attachments/assets/253df315-2471-4f36-844d-eb173565bcd8" />
+
+influence
+
+جب کسی شخص کی بات، مشورے یا رویے کی وجہ سے دوسرے شخص کی سوچ، فیصلہ یا عادت بدل جائے، تو اسے اثر انداز ہونا کہتے ہیں
+
+اثر , اثر انداز ہونا
+
+
+<img width="752" height="290" alt="image" src="https://github.com/user-attachments/assets/ea8ee264-4add-47f2-9133-825a140b8f14" />
+
+
+This is a dense forest.
+
+یہ ایک گھنا جنگل ہے۔
+
+Dense
+
+گھنا، گنجان
+
+
+
+
+
+
+
 
 
 
