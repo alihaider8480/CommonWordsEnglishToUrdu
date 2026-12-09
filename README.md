@@ -3775,7 +3775,7 @@ jesus
 
 حضرت عیسیٰ۔
 
-zionist jesus (matlab people jo manga hai hazeat eisa ko)
+zionist jesus (matlab people jo manya hai hazrat eisa ko)
 
 یہودی لوگ جو Zionism کے حامی ہوں—یعنی اسرائیل کو یہودی قوم کے وطن کے طور پر قائم رہنے کے خیال کو سپورٹ کرتے ہوں۔ 
 
