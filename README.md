@@ -3851,6 +3851,56 @@ Dense
 
 گھنا، گنجان
 
+He is snaggle-toothed.
+
+اس کے دانت ٹیڑھے میڑھے ہیں
+
+He has a snaggletooth.
+
+اس کا ایک دانت ٹیڑھا یا باہر نکلا ہوا ہے
+
+Snaggle-toothed
+
+ٹیڑھے میڑھے دانتوں والا
+
+snaggleTooth
+
+ٹیڑھا یا باہر نکلا ہوا دانت
+
+Let’s roll the dice and see what happens.(idom)
+    
+چلو قسمت آزماتے ہیں اور دیکھتے ہیں کیا ہوتا ہے
+
+dice
+
+چھکا
+
+You ain’t whooping shit.
+
+ تم کسی کا کچھ نہیں بگاڑ سکتے
+
+I ain’t afraid of you.
+    
+میں تم سے نہیں ڈرتا
+
+ain't (ya bolna wali english ma use hota hai)
+
+am not , are not
+
+He got a whooping.
+
+اس کی خوب پٹائی ہوئی۔
+
+They whooped us in the game.
+    
+انہوں نے ہمیں کھیل میں بری طرح شکست دی
+
+Whoop ( Whooped , whooping)
+
+پٹائی کرنا
+
+
+
 
 
 
