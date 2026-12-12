@@ -3899,9 +3899,17 @@ Whoop ( Whooped , whooping)
 
 پٹائی کرنا
 
+vulnerability ( a weakness that makes someone or something open to harm or emotional hurt)
 
+ کمزوری یا غیر محفوظ حالت جس سے نقصان ہو سکتا ہے۔
 
+This system has a vulnerability that hackers can exploit
 
+اس سسٹم میں ایک ایسی کمزوری ہے جس کا ہیکرز فائدہ اٹھا سکتے ہیں
+
+Exploit
+
+ فائدہ اٹھانا، کسی کی کمزوری کو اپنے فائدے کے لیے استعمال کرنا۔ 
 
 
 
