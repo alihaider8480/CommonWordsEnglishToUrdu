@@ -2023,7 +2023,7 @@ im pleading with you
 
 میں آپ سے التجا کر رہا ہوں۔
 
-plead
+plead ( beseech)
 
 التجا کرنا, رحم کے لئے التجا کرنا,
 
