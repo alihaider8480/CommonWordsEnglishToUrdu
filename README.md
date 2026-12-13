@@ -3911,7 +3911,25 @@ Exploit
 
  فائدہ اٹھانا، کسی کی کمزوری کو اپنے فائدے کے لیے استعمال کرنا۔ 
 
+She swore to forswear violence.
+    
+اس نے تشدد ترک کرنے کی قسم کھائی
 
+He swore falsely to protect himself.
+
+ اس نے خود کو بچانے کے لیے جھوٹی قسم کھائی
+
+forswear
+
+ترک کرنا، کسی چیز کو چھوڑنے کا عہد کرنا
+
+swear
+
+جھوٹی
+
+swear falsely
+
+جھوٹی قسم کھانا
 
 
 
