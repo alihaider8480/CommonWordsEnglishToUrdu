@@ -3931,7 +3931,13 @@ swear falsely
 
 جھوٹی قسم کھانا
 
+i will shove my arm up your ass and work your mouth
 
+میں اپنا بازو تمہاری گانڈ میں گھسیڑ دوں گا اور تمہارا منہ چلاؤں گا
+
+shove
+
+گھسیڑنا  , زبردستی اندر گھسیڑنا یا ٹھونسنا
 
 
 
