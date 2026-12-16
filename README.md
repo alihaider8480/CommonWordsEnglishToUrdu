@@ -3939,7 +3939,21 @@ shove
 
 گھسیڑنا  , زبردستی اندر گھسیڑنا یا ٹھونسنا
 
+No offence, but I don’t agree with you.
 
+برا مت ماننا، لیکن میں تم سے اتفاق نہیں کرتا
+
+You’re being childish. No offence.
+
+تم بچکانہ حرکتیں کر رہے ہو۔ برا مت ماننا
+
+no offence but
+
+برا مت ماننا، لیکن۔۔
+
+no offence (offense bhi aik hi bat hai)
+
+برا مت ماننا
 
 
 
